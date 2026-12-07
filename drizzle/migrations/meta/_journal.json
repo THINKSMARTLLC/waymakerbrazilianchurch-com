@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796682552599,
+      "tag": "0000_restrict_church_settings_to_authorized_accounts",
+      "breakpoints": true
+    }
+  ]
+}

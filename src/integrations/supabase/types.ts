@@ -24,6 +24,7 @@ export type Database = {
           user_email: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           created_at?: string
@@ -56,6 +57,7 @@ export type Database = {
           updated_at: string
           verse: number
         }
+        ComputedFields: never
         Insert: {
           book: string
           chapter: number
@@ -89,6 +91,7 @@ export type Database = {
           member_id: string
           read_date: string
         }
+        ComputedFields: never
         Insert: {
           book: string
           chapter: number
@@ -120,6 +123,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           checkin_radius_meters?: number
@@ -154,6 +158,7 @@ export type Database = {
           id: string
           member_id: string
         }
+        ComputedFields: never
         Insert: {
           completed_date: string
           created_at?: string
@@ -189,6 +194,7 @@ export type Database = {
           member_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           devotional_id: string
@@ -232,6 +238,7 @@ export type Database = {
           title: string
           verse_text: string | null
         }
+        ComputedFields: never
         Insert: {
           application: string
           bible_reference: string
@@ -267,6 +274,7 @@ export type Database = {
           message: string
           visibility: string
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           created_at?: string
@@ -301,6 +309,7 @@ export type Database = {
           id: string
           reason: string
         }
+        ComputedFields: never
         Insert: {
           dismissed_at?: string
           dismissed_by?: string | null
@@ -328,6 +337,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -360,6 +370,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -388,6 +399,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -417,6 +429,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           base_activity_type: Database["public"]["Enums"]["activity_type"]
@@ -451,6 +464,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -475,6 +489,7 @@ export type Database = {
           ledger_id: string
           payment_id: string
         }
+        ComputedFields: never
         Insert: {
           amount_applied: number
           created_at?: string
@@ -519,6 +534,7 @@ export type Database = {
           status: Database["public"]["Enums"]["activity_status"]
           validation_type: string
         }
+        ComputedFields: never
         Insert: {
           activity_date?: string
           activity_type: Database["public"]["Enums"]["activity_type"]
@@ -587,10 +603,11 @@ export type Database = {
           updated_at: string
           week_reference: string
         }
+        ComputedFields: never
         Insert: {
           amount_due?: number
           amount_paid?: number
-          balance?: number | null
+          balance?: never
           created_at?: string
           id?: string
           member_id: string
@@ -602,7 +619,7 @@ export type Database = {
         Update: {
           amount_due?: number
           amount_paid?: number
-          balance?: number | null
+          balance?: never
           created_at?: string
           id?: string
           member_id?: string
@@ -623,8 +640,9 @@ export type Database = {
           restored: boolean
           restored_at: string | null
           restored_by: string | null
-          snapshot_data: Json
+          snapshot_data: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           id?: string
           merge_date?: string
@@ -634,7 +652,7 @@ export type Database = {
           restored?: boolean
           restored_at?: string | null
           restored_by?: string | null
-          snapshot_data: Json
+          snapshot_data: NonNullable<Json>
         }
         Update: {
           id?: string
@@ -645,7 +663,7 @@ export type Database = {
           restored?: boolean
           restored_at?: string | null
           restored_by?: string | null
-          snapshot_data?: Json
+          snapshot_data?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -662,6 +680,7 @@ export type Database = {
           status: Database["public"]["Enums"]["visit_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           assigned_to?: string | null
           completed_at?: string | null
@@ -738,6 +757,7 @@ export type Database = {
           user_id: string | null
           weekly_contribution_usd: number
         }
+        ComputedFields: never
         Insert: {
           accepted_jesus?: boolean
           address?: string | null
@@ -846,6 +866,7 @@ export type Database = {
           id: string
           payment_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           contribution_type: Database["public"]["Enums"]["contribution_type"]
@@ -886,6 +907,7 @@ export type Database = {
           stripe_subscription_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           beneficiary_member_id: string
           contribution_type?:
@@ -940,6 +962,7 @@ export type Database = {
           stripe_payment_intent_id: string | null
           stripe_subscription_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           base_amount?: number | null
@@ -1016,6 +1039,7 @@ export type Database = {
           status: Database["public"]["Enums"]["engagement_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           action_type: Database["public"]["Enums"]["social_action_type"]
           created_at?: string
@@ -1063,6 +1087,7 @@ export type Database = {
           processed_at: string
           stripe_event_id: string
         }
+        ComputedFields: never
         Insert: {
           event_type?: string | null
           id?: string
@@ -1086,6 +1111,7 @@ export type Database = {
           subscription_status: Database["public"]["Enums"]["subscription_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1120,6 +1146,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -1152,6 +1179,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           church_name?: string | null
           created_at?: string
@@ -1191,6 +1219,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1219,12 +1248,18 @@ export type Database = {
         Args: { message_id: number; queue_name: string }
         Returns: boolean
       }
-      email_queue_dispatch: { Args: never; Returns: undefined }
+      email_queue_dispatch: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       enqueue_email: {
         Args: { payload: Json; queue_name: string }
         Returns: number
       }
-      generate_weekly_ledger_entries: { Args: never; Returns: number }
+      generate_weekly_ledger_entries: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
